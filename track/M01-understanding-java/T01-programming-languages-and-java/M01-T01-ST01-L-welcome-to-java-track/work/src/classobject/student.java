@@ -7,5 +7,4 @@ public class student {
     void run() {
         System.out.println("Running");
     }
-
 }
