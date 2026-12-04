@@ -14,6 +14,9 @@ public class demo2 {
 
         int res = a + b;
         System.out.println("Addition result is : " + res);
+
+        sc.close();
+
     }
 
 }
