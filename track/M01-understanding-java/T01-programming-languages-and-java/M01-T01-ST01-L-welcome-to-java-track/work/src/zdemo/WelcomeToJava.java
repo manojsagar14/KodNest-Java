@@ -1,3 +1,5 @@
+package zdemo;
+
 public class WelcomeToJava {
     public static void main(String[] args) {
         String name = "Rahul";

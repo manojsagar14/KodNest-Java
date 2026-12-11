@@ -1,3 +1,5 @@
+package zdemo;
+
 public class ternary {
     public static void main(String[] args) {
         int age = 12;

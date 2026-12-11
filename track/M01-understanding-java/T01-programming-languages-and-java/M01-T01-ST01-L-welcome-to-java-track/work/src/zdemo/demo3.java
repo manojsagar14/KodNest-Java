@@ -1,3 +1,5 @@
+package zdemo;
+
 public class demo3 {
     public static void main(String[] args) {
         short a = 55;

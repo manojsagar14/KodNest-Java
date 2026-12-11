@@ -1,3 +1,5 @@
+package zdemo;
+
 public class switchDemo {
     public static void main(String[] args) {
         int marks = 82;

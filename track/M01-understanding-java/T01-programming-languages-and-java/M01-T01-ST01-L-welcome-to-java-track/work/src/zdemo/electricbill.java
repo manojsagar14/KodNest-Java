@@ -1,3 +1,5 @@
+package zdemo;
+
 public class electricbill {
     public static void main(String[] args) {
         String customerName = "Rahul";
